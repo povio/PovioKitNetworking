@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-    <a href="https://swiftpackageregistry.com/poviolabs/PovioKit" alt="Package">
+    <a href="https://swiftpackageregistry.com/povio/PovioKitNetworking" alt="Package">
         <img src="https://img.shields.io/badge/SPM-Swift-lightgrey.svg" />
     </a>
     <a href="https://www.swift.org" alt="Swift">
@@ -12,8 +12,8 @@
     <a href="./LICENSE" alt="License">
         <img src="https://img.shields.io/badge/Licence-MIT-red.svg" />
     </a>
-    <a href="https://github.com/poviolabs/PovioKit/actions/workflows/Tests.yml" alt="Tests Status">
-        <img src="https://github.com/poviolabs/PovioKitNetworking/actions/workflows/Tests.yml/badge.svg" />
+    <a href="https://github.com/povio/PovioKitNetworking/actions/workflows/Tests.yml" alt="Tests Status">
+        <img src="https://github.com/povio/PovioKitNetworking/actions/workflows/Tests.yml/badge.svg" />
     </a>
 </p>
 
@@ -30,7 +30,7 @@
 
 ### Swift Package Manager
 - In Xcode, click `File` -> `Add Package Dependencies...`  
-- Insert `https://github.com/poviolabs/PovioKitNetworking` in the Search field.
+- Insert `https://github.com/povio/PovioKitNetworking` in the Search field.
 - Select a desired `Dependency Rule`. Usually "Up to Next Major Version" with "1.0.0".
 - Select "Add Package" button and check one or all given products from the list:
   - *PovioKitNetworking* (core library)
